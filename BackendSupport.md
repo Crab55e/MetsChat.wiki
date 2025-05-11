@@ -1,0 +1,4 @@
+# BackendSupport
+
+MetsChatにおいて、Velocityでは扱えない情報をバックエンドのサーバーから取得するための機能バックエンドサポート(BackendSupport)といいます  
+以下にセットアップの手順を記載します
