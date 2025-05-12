@@ -1,6 +1,7 @@
 # BackendSupport
 
-MetsChat において、Velocity では扱えない情報をバックエンドのサーバーから取得するための機能バックエンドサポート (BackendSupport) といいます。  
+MetsChat において、Velocity では扱えない情報をバックエンドのサーバーから取得するための機能を  
+バックエンドサポート (BackendSupport) といいます。  
 以下にセットアップの手順を記載します。
 
 ## 1. プロキシ側のバックエンドサポートサーバーの設定
