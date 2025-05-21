@@ -26,11 +26,12 @@ secret はセキュリティ面で重要な要素となるため、UUIDなどを
 
 ## 2. バックエンドにクライアントを設置
 
-[Crab55e/MetsChatBackendSupport](https://github.com/Crab55e/MetsChatBackendSupport) (未公開)  
+[Crab55e/MetsChatBackendSupport](https://github.com/Crab55e/MetsChatBackendSupport)  
 を Velocity 下の各バックエンドサーバーに導入します。  
 こちらのプラグインを設置することで、プラグインが Velocity の MetsChat へと様々な情報を送ることが出来るようになります。  
 
 ## 3. バックエンドサポートクライアントを設定
+
 デフォルトでは以下のような設定になっています
 
 ### `config.yml`
