@@ -39,7 +39,7 @@ HMAC の生成には `HmacSHA256` をアルゴリズムとして使用します�
 | `data`      | イベントのデータ                   | `...`                      |
 
 ### `event`
-`event` は BackendSupport が MetsChat にメッセージを送信する際のイベント名です。
+`event` は BackendSupport が MetsChat にメッセージを送信する際のイベント名です。  
 イベント名の一覧は [こちら](#event-について) から参照できます。
 
 ### `server_id`
