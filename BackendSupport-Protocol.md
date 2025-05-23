@@ -13,7 +13,8 @@ BackendSupport は 例として以下のような通信を TCP で MetsChat へ�
         "event": "plugin_enabled",
         "server_id": "main",
         "timestamp": "2025-05-21T08:37:37.084Z",
-        "data": { "name": "MetsChatBackendSupport" }
+        "data": { "name": "MetsChatBackendSupport" },
+        "json_component": ""
     },
     "signature": "<SIGNATURE>"
 }
